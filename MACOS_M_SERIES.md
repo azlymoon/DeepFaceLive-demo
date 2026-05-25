@@ -7,9 +7,9 @@
 
 ```bash
 cd /Users/azly/mlsecops/demo
-/opt/homebrew/bin/python3.10 -m venv .venv
-.venv/bin/python -m pip install --upgrade pip setuptools wheel
-.venv/bin/python -m pip install -r requirements-macos-apple-silicon.txt
+/opt/homebrew/bin/python3.10 -m venv venv
+python -m pip install --upgrade pip setuptools wheel
+python -m pip install -r requirements.txt
 ```
 
 `ffmpeg` и `ffprobe` должны быть доступны в `PATH`.
@@ -43,7 +43,7 @@ cd /Users/azly/mlsecops/demo
 
 ## Что было изменено для macOS
 
-- Добавлен файл зависимостей `requirements-macos-apple-silicon.txt`.
+- Добавлен файл зависимостей `requirements.txt`.
 - Добавлен запускатель `run_macos.sh`.
 - Исправлены импорты `collections.abc.Iterable` для Python 3.10+.
 - Исправлены устаревшие алиасы `np.int`/`np.float` для современных NumPy.

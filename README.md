@@ -33,9 +33,9 @@ brew install python@3.10 ffmpeg
 git clone https://github.com/azlymoon/DeepFaceLive-demo.git
 cd DeepFaceLive-demo
 
-/opt/homebrew/bin/python3.10 -m venv .venv
-.venv/bin/python -m pip install --upgrade pip setuptools wheel
-.venv/bin/python -m pip install -r requirements-macos-apple-silicon.txt
+/opt/homebrew/bin/python3.10 -m venv venv
+python -m pip install --upgrade pip setuptools wheel
+python -m pip install -r requirements.txt
 ```
 
 ## Запуск
@@ -47,7 +47,7 @@ cd DeepFaceLive-demo
 При первом запуске скрипт создаст `userdata/` и выполнит:
 
 ```bash
-.venv/bin/python main.py dev merge_large_files
+python main.py dev merge_large_files
 ```
 
 Это нужно, потому что часть больших ONNX/PTH/YAML моделей хранится в репозитории split-файлами, чтобы их можно было пушить в GitHub без Git LFS.
@@ -99,7 +99,7 @@ rm -rf userdata/coreml_cache
 Если склеенные модели отсутствуют или повреждены:
 
 ```bash
-.venv/bin/python main.py dev merge_large_files
+python main.py dev merge_large_files
 ```
 
 Если окно результата не видно:
