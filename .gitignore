@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs and local output
+*.log
+*.tmp
+*.bak
+*.swp
+
+# DeepFaceLive runtime data
+/userdata/
+
+# CoreML/ONNX Runtime generated caches
+*.mlmodelc/
+*.mlpackage/
+*.coremlmodel/
+
+# Large files generated from tracked split parts.
+/modelhub/cv/FaceMarkerLBF/lbfmodel.yaml
+/modelhub/onnx/InsightFaceSwap/inswapper_128.onnx
+/modelhub/onnx/InsightFaceSwap/w600k_r50.onnx
+/modelhub/onnx/LIA/generator.onnx
+/modelhub/onnx/S3FD/S3FD.onnx
+/modelhub/torch/S3FD/S3FD.pth
+
+# Local archives or one-off packaged builds
+*.zip
+*.tar
+*.tar.gz
+*.7z

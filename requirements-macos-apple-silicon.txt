@@ -1,0 +1,7 @@
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+onnx==1.16.2
+onnxruntime==1.17.3
+PyQt6==6.7.1
+numexpr==2.10.1
+h5py==3.11.0
